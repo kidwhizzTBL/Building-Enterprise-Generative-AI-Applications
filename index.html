@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Generative AI Applications - Interactive Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">GenAI Learning</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#infrastructure" class="nav-link">Infrastructure</a></li>
+                <li><a href="#platform" class="nav-link">Platform</a></li>
+                <li><a href="#llm" class="nav-link">LLM</a></li>
+                <li><a href="#data" class="nav-link">Data Pipeline</a></li>
+                <li><a href="#agent" class="nav-link">Agents</a></li>
+                <li><a href="#ui" class="nav-link">UI/Apps</a></li>
+                <li><a href="#practices" class="nav-link">Practices</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="animated-text">Building Enterprise</span>
+                    <span class="animated-text delay-1">Generative AI</span>
+                    <span class="animated-text delay-2">Applications</span>
+                </h1>
+                <p class="hero-subtitle">Master the 6-layer architecture that powers enterprise AI solutions. Interactive learning with quizzes, visual guides, and real-world insights.</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">6</span>
+                        <span class="stat-label">Core Layers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">15</span>
+                        <span class="stat-label">Key Concepts</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4</span>
+                        <span class="stat-label">Quiz Challenges</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://pplx-res.cloudinary.com/image/upload/v1754698335/pplx_project_search_images/e3ccc6bf2db0178c09a6b86707033bdc63ce2624.png" alt="AI Neural Network" class="hero-img">
+            </div>
+        </div>
+        
+        <!-- Progress Section -->
+        <div class="progress-section">
+            <h3>Your Learning Progress</h3>
+            <div class="progress-bar">
+                <div class="progress-fill" id="overallProgress"></div>
+            </div>
+            <div class="progress-stats">
+                <span id="progressText">0% Complete</span>
+                <span id="pointsText">0 Points Earned</span>
+            </div>
+        </div>
+
+        <!-- Architecture Overview -->
+        <div class="architecture-preview">
+            <h3>Enterprise GenAI Tech Stack</h3>
+            <img src="https://i0.wp.com/www.markwilson.co.uk/blog/uploads/1616821140316.jpg?fit=772%2C753&ssl=1" alt="Enterprise Architecture Stack" class="architecture-img">
+        </div>
+    </section>
+
+    <!-- Infrastructure Layer -->
+    <section id="infrastructure" class="learning-section" data-section="infrastructure">
+        <div class="section-header">
+            <div class="section-icon">🏗️</div>
+            <h2>Infrastructure & Platform Layer</h2>
+            <p>The foundation of computational resources for GenAI systems</p>
+        </div>
+
+        <div class="content-grid">
+            <div class="content-card expandable" data-card="infra-overview">
+                <div class="card-header">
+                    <h3>Infrastructure Overview</h3>
+                    <span class="expand-icon">+</span>
+                </div>
+                <div class="card-content">
+                    <p>Underlying physical and virtual resources required to support the model (e.g., hardware, storage solutions, networking resources)</p>
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1754778332/pplx_project_search_images/1693fd3d9ea0e3760695f0cb5ee36696b7c5c931.png" alt="Cloud Infrastructure" class="content-image">
+                </div>
+            </div>
+
+            <div class="content-card expandable" data-card="deployment-models">
+                <div class="card-header">
+                    <h3>Deployment Models</h3>
+                    <span class="expand-icon">+</span>
+                </div>
+                <div class="card-content">
+                    <div class="deployment-options">
+                        <div class="deployment-option">
+                            <h4>🏢 On-Premises (Self-Managed)</h4>
+                            <div class="pros-cons">
+                                <div class="pros">
+                                    <strong>Pros:</strong> Full control, Predictable costs, Ideal for compliance
+                                </div>
+                                <div class="cons">
+                                    <strong>Cons:</strong> High maintenance, Large upfront investment, Longer implementation
+                                </div>
+                            </div>
+                        </div>
+                        <div class="deployment-option">
+                            <h4>☁️ Cloud-Based (Self-Managed)</h4>
+                            <div class="pros-cons">
+                                <div class="pros">
+                                    <strong>Pros:</strong> Scalable resources, Cloud compliance support, Moderate setup
+                                </div>
+                                <div class="cons">
+                                    <strong>Cons:</strong> Variable costs, Shared security responsibility, Configuration required
+                                </div>
+                            </div>
+                        </div>
+                        <div class="deployment-option">
+                            <h4>🌐 Cloud-Based (Hosted API)</h4>
+                            <div class="pros-cons">
+                                <div class="pros">
+                                    <strong>Pros:</strong> Fast deployment, Built-in redundancy, Low complexity
+                                </div>
+                                <div class="cons">
+                                    <strong>Cons:</strong> Potential vendor lock-in, Less control, Scaling costs
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="checkpoint-quiz" data-quiz="infrastructure">
+            <h3>🎯 Knowledge Checkpoint</h3>
+            <div class="quiz-question">
+                <p><strong>What are the three primary deployment models for GenAI infrastructure?</strong></p>
+                <div class="quiz-options">
+                    <button class="quiz-option" data-answer="0">On-Premises, Cloud-Based Self-Managed, Cloud-Based Hosted API</button>
+                    <button class="quiz-option" data-answer="1">Private, Public, Hybrid</button>
+                    <button class="quiz-option" data-answer="2">Local, Remote, Distributed</button>
+                    <button class="quiz-option" data-answer="3">Traditional, Modern, Future</button>
+                </div>
+                <div class="quiz-feedback hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Layer -->
+    <section id="platform" class="learning-section" data-section="platform">
+        <div class="section-header">
+            <div class="section-icon">🛠️</div>
+            <h2>Platform Layer</h2>
+            <p>Development environments and tooling for AI applications</p>
+        </div>
+
+        <div class="content-grid">
+            <div class="content-card">
+                <h3>Platform Capabilities</h3>
+                <p>Software and tools that enable the development, deployment, and management of LLM applications</p>
+                <ul class="feature-list">
+                    <li>Development environments and tooling</li>
+                    <li>Coding, testing, and refining AI algorithms</li>
+                    <li>Vital throughout the AI lifecycle</li>
+                </ul>
+                <img src="https://pplx-res.cloudinary.com/image/upload/v1754680312/pplx_project_search_images/49c84f9276b66070b6710cf6cf5dfa739cdcc7d9.png" alt="Cloud Computing Layers" class="content-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- LLM Layer -->
+    <section id="llm" class="learning-section" data-section="llm">
+        <div class="section-header">
+            <div class="section-icon">🧠</div>
+            <h2>Large Language Model (LLM) Layer</h2>
+            <p>The core algorithms that power AI text, speech, and image generation</p>
+        </div>
+
+        <div class="content-grid">
+            <div class="content-card">
+                <h3>LLM Capabilities</h3>
+                <p>Complex algorithms and data to learn patterns and structures of language, allowing them to generate human-like text, speech, and images</p>
+                <ul class="feature-list">
+                    <li>Core component for enterprise GenAI applications</li>
+                    <li>Different models have varying capabilities and performance</li>
+                    <li>May require intelligent orchestration for multi-model applications</li>
+                    <li>Need for continual experimentation and improvement</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Pipeline Layer -->
+    <section id="data" class="learning-section" data-section="data">
+        <div class="section-header">
+            <div class="section-icon">📊</div>
+            <h2>Data & Pipeline Layer</h2>
+            <p>Mission-specific data processing and transformation</p>
+        </div>
+
+        <div class="content-grid">
+            <div class="content-card expandable" data-card="data-overview">
+                <div class="card-header">
+                    <h3>Data Pipeline Overview</h3>
+                    <span class="expand-icon">+</span>
+                </div>
+                <div class="card-content">
+                    <p>Mission-specific data used for steering or training models with preprocessing, transformation, and integration capabilities</p>
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1757344873/pplx_project_search_images/13068b7d68dfad039033cd1fa59b40a91cde18c7.png" alt="Data Pipeline Process" class="content-image">
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h3>Key Processes</h3>
+                <div class="process-grid">
+                    <div class="process-item">
+                        <div class="process-icon">🧹</div>
+                        <span>Data cleaning and PII removal</span>
+                    </div>
+                    <div class="process-item">
+                        <div class="process-icon">🔤</div>
+                        <span>Tokenization and vectorization</span>
+                    </div>
+                    <div class="process-item">
+                        <div class="process-icon">📈</div>
+                        <span>Metadata enrichment for RAG</span>
+                    </div>
+                    <div class="process-item">
+                        <div class="process-icon">🔗</div>
+                        <span>Integration of structured and unstructured sources</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="checkpoint-quiz" data-quiz="data">
+            <h3>🎯 Knowledge Checkpoint</h3>
+            <div class="quiz-question">
+                <p><strong>What does RAG stand for in the context of GenAI?</strong></p>
+                <div class="quiz-options">
+                    <button class="quiz-option" data-answer="0">Real-time AI Generation</button>
+                    <button class="quiz-option" data-answer="1">Retrieval-Augmented Generation</button>
+                    <button class="quiz-option" data-answer="2">Rapid Application Growth</button>
+                    <button class="quiz-option" data-answer="3">Robust AI Governance</button>
+                </div>
+                <div class="quiz-feedback hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agent Layer -->
+    <section id="agent" class="learning-section" data-section="agent">
+        <div class="section-header">
+            <div class="section-icon">🤖</div>
+            <h2>Agent & Capability Layer</h2>
+            <p>Autonomous workflows with varying degrees of agency</p>
+        </div>
+
+        <div class="content-grid">
+            <div class="content-card">
+                <h3>Agent Architecture</h3>
+                <p>Tools and techniques used to coordinate and execute autonomous workflows with varying degrees of agency</p>
+                <img src="https://pplx-res.cloudinary.com/image/upload/v1754681051/pplx_project_search_images/9488382e224fa6537fa3ab24f5af8ece24f9be55.png" alt="AI Agent Architecture" class="content-image">
+            </div>
+
+            <div class="content-card expandable" data-card="agentic-spectrum">
+                <div class="card-header">
+                    <h3>Agentic Spectrum</h3>
+                    <span class="expand-icon">+</span>
+                </div>
+                <div class="card-content">
+                    <div class="spectrum-items">
+                        <div class="spectrum-item level-1">
+                            <span class="level-indicator">1</span>
+                            <div>
+                                <strong>Fixed Prompt Chaining</strong>
+                                <p>Rule-based tasks</p>
+                            </div>
+                        </div>
+                        <div class="spectrum-item level-2">
+                            <span class="level-indicator">2</span>
+                            <div>
+                                <strong>Applications with Agency</strong>
+                                <p>Decision-making with predefined logic</p>
+                            </div>
+                        </div>
+                        <div class="spectrum-item level-3">
+                            <span class="level-indicator">3</span>
+                            <div>
+                                <strong>Agentic Workflows</strong>
+                                <p>Complex sequenced events with human approval</p>
+                            </div>
+                        </div>
+                        <div class="spectrum-item level-4">
+                            <span class="level-indicator">4</span>
+                            <div>
+                                <strong>Partially Autonomous Agents</strong>
+                                <p>Mostly independent with human input for complex decisions</p>
+                            </div>
+                        </div>
+                        <div class="spectrum-item level-5">
+                            <span class="level-indicator">5</span>
+                            <div>
+                                <strong>Fully Autonomous Agents</strong>
+                                <p>Independent operation with complex decision-making</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="checkpoint-quiz" data-quiz="agent">
+            <h3>🎯 Knowledge Checkpoint</h3>
+            <div class="quiz-question">
+                <p><strong>According to the document, what percentage of human-level performance does the Claude AI Agent Computer Interface achieve?</strong></p>
+                <div class="quiz-options">
+                    <button class="quiz-option" data-answer="0">25%</button>
+                    <button class="quiz-option" data-answer="1">14%</button>
+                    <button class="quiz-option" data-answer="2">50%</button>
+                    <button class="quiz-option" data-answer="3">35%</button>
+                </div>
+                <div class="quiz-feedback hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UI/Application Layer -->
+    <section id="ui" class="learning-section" data-section="ui">
+        <div class="section-header">
+            <div class="section-icon">💻</div>
+            <h2>UI/Application Layer</h2>
+            <p>End-user interfaces for accessing LLM capabilities</p>
+        </div>
+
+        <div class="content-grid">
+            <div class="content-card">
+                <h3>Interface Types</h3>
+                <p>End-user software applications through which users access and use the LLM capabilities</p>
+                <div class="interface-grid">
+                    <div class="interface-item">
+                        <div class="interface-icon">💬</div>
+                        <span>Conversational Interfaces (Chatbots/Assistants)</span>
+                    </div>
+                    <div class="interface-item">
+                        <div class="interface-icon">⚙️</div>
+                        <span>Autonomous Backend Processes</span>
+                    </div>
+                    <div class="interface-item">
+                        <div class="interface-icon">🔌</div>
+                        <span>Structured Pipelines/API Integrations</span>
+                    </div>
+                    <div class="interface-item">
+                        <div class="interface-icon">🔧</div>
+                        <span>Augmenting Existing Applications</span>
+                    </div>
+                    <div class="interface-item">
+                        <div class="interface-icon">🛠️</div>
+                        <span>Standalone Tools</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h3>Chatbot UI Examples</h3>
+                <div class="ui-examples">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1754677073/pplx_project_search_images/bcc74ff1eee5c830c8a5a13998563553247d294c.png" alt="Slack Chatbot Interface" class="ui-example-img">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1754677998/pplx_project_search_images/5b58545eab739a3d97573412c4f6eeef035aa4d5.png" alt="Chatbot Customization" class="ui-example-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cross-Cutting Practices -->
+    <section id="practices" class="learning-section" data-section="practices">
+        <div class="section-header">
+            <div class="section-icon">🔒</div>
+            <h2>GenAI Stack Practices</h2>
+            <p>LLMOps & AI Governance, Risk, and Compliance</p>
+        </div>
+
+        <div class="content-grid">
+            <div class="content-card">
+                <h3>🔄 LLMOps</h3>
+                <p>The pipelines necessary to rapidly design, develop, test, evaluate, deploy, and continuously monitor and improve generative AI solutions</p>
+                <ul class="feature-list">
+                    <li>Real-Time Performance Monitoring</li>
+                    <li>Output Quality and Drift Monitoring</li>
+                    <li>Feedback Loops and Retraining Strategy</li>
+                </ul>
+            </div>
+
+            <div class="content-card">
+                <h3>🛡️ AI GRC</h3>
+                <p>Interrelated disciplines used to operate GenAI systems securely, safely, and responsibly</p>
+                <ul class="feature-list">
+                    <li>Bias Detection and Mitigation</li>
+                    <li>Security Vulnerability Management</li>
+                    <li>Responsible AI and Ethical Guardrails</li>
+                    <li>Testing, Validation, and Reliability Assurance</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="checkpoint-quiz" data-quiz="practices">
+            <h3>🎯 Final Knowledge Checkpoint</h3>
+            <div class="quiz-question">
+                <p><strong>Which is NOT one of the six layers in the GenAI Tech Stack Architecture?</strong></p>
+                <div class="quiz-options">
+                    <button class="quiz-option" data-answer="0">Infrastructure</button>
+                    <button class="quiz-option" data-answer="1">Marketing</button>
+                    <button class="quiz-option" data-answer="2">Data and Data Pipeline</button>
+                    <button class="quiz-option" data-answer="3">Agent and Capability</button>
+                </div>
+                <div class="quiz-feedback hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Completion Section -->
+    <section id="completion" class="completion-section hidden">
+        <div class="completion-content">
+            <div class="completion-icon">🎉</div>
+            <h2>Congratulations!</h2>
+            <p>You've completed the Enterprise GenAI Learning Journey</p>
+            <div class="completion-stats">
+                <div class="completion-stat">
+                    <span class="stat-number" id="finalScore">0</span>
+                    <span class="stat-label">Total Points</span>
+                </div>
+                <div class="completion-stat">
+                    <span class="stat-number" id="quizzesCompleted">0</span>
+                    <span class="stat-label">Quizzes Completed</span>
+                </div>
+            </div>
+            <button class="btn btn--primary" onclick="restartLearning()">Start Again</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Based on "Building Enterprise Generative AI Applications" - Booz Allen Hamilton 2025 White Paper</p>
+            <p>Interactive Learning Experience | © 2025</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
